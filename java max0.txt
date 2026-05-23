@@ -1,0 +1,33 @@
+package exo1;
+import java.util.Scanner;
+
+public class TestEtudiant {
+
+	public static void main(String[] args) {
+		int A;
+		int B;
+		int C;
+		Scanner sc = new Scanner(System.in);
+		System.out.println("sasir le premier nombre   ");
+		A = sc.nextInt();
+		System.out.println("sasir le deuxieme nombre   ");
+		B = sc.nextInt();
+		System.out.println("sasir le troisieme nombre   ");
+		C = sc.nextInt();
+		int max= A ;
+		if (B>max && B>C) {	
+			max = B;
+		}
+		else if (C>max && C>A ) {	
+			 max = C;	
+		}
+		else  {	
+			max = A;
+			
+		}System.out.println("le max est   "+ max);
+		sc.close();
+			
+		}
+		
+		
+		}

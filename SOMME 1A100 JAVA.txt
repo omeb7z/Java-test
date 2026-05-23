@@ -1,0 +1,12 @@
+package exo1;
+
+public class TestEtudiant {
+
+	public static void main(String[] args) {
+		int n=0;
+		for (int i=0;i<=100;i++) {
+				n=n+i;
+		
+	}System.out.println("la somme des nombres de 1 jusqu'a 100 :"+n);
+	
+		}}

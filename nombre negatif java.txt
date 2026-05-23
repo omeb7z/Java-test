@@ -1,0 +1,17 @@
+package exo1;
+import java.util.Scanner;
+
+public class TestEtudiant {
+
+	public static void main(String[] args) {
+		int A; 
+		System.out.println("entrer un nombre negative");
+		Scanner sc = new Scanner(System.in);
+		A = sc.nextInt();
+		while (A>0) {
+			System.out.println("entrer un nombre negative");
+			A = sc.nextInt();
+		}
+		sc.close();
+			
+		}}

@@ -1,0 +1,42 @@
+package exo1;
+import java.util.Scanner;
+
+public class TestEtudiant {
+
+	public static void main(String[] args) {
+		int A;
+		int B;
+		int operations;
+		int resultat=0;
+		System.out.println("   calculatrice   ");
+		Scanner sc = new Scanner(System.in);
+		System.out.println("sasir le premier nombre   ");
+		A = sc.nextInt();
+		System.out.println("sasir le deuxieme nombre   ");
+		B = sc.nextInt();
+		System.out.println("choisit l'operation   ");
+		System.out.println("1 addition   ");
+		System.out.println("2 soustraction ");
+		System.out.println("3 multiplication ");
+		System.out.println("4 division ");
+		operations = sc.nextInt();
+		
+		switch(operations){
+				case 1:
+					resultat = A + B;
+					break;
+				case 2:
+					resultat = A - B ;
+					break;
+				case 3:
+					resultat = A * B;
+					break;
+				case 4:
+					resultat = A / B ;
+					break;
+				}
+		System.out.println("la resultat est : "+resultat);
+		
+		sc.close();
+			
+		}}

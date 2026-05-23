@@ -1,0 +1,25 @@
+package exo1;
+
+import java.util.Scanner;
+
+public class TestEtudiant {
+
+	public static void main(String[] args) {
+		int taille;
+		Scanner sc = new Scanner(System.in);
+		System.out.println("veuiller entrer la taille du tabelau ");
+		taille = sc.nextInt();
+		int[]  monTableau = new int[taille];
+		
+		for (int i = 0; i < monTableau.length; i++) {
+            System.out.print("Entrez l'élément n°" + (i + 1) + " : ");
+            monTableau[i] = sc.nextInt();}
+            sc.close();
+            System.out.println("--- Votre Tableau ---");
+            for (int t = 0; t < monTableau.length; t++) {
+                System.out.print(monTableau[t] + " | ");
+            }
+	}
+	
+	}
+	

@@ -1,0 +1,22 @@
+package exo1;
+
+import java.util.Scanner;
+
+public class TestEtudiant {
+
+	public static void main(String[] args) {
+		int bases,puissances;
+		Scanner sc = new Scanner (System.in);
+		System.out.println("entrer la puissances ");
+		puissances = sc.nextInt();
+		System.out.println("entrer la bases ");
+		bases = sc.nextInt();
+		int resultat=1;
+		for (int i=1;i<=puissances;i++) {
+				resultat=resultat * bases ;
+		
+	}System.out.println("la resultat :"+resultat);
+	sc.close();
+	
+	}
+	}

@@ -1,0 +1,40 @@
+package exo1;
+import java.util.Scanner;
+
+public class TestEtudiant {
+
+	public static void main(String[] args) {
+		int A;
+		int B;
+		int C;
+		Scanner sc = new Scanner(System.in);
+		System.out.println("sasir le premier nombre   ");
+		A = sc.nextInt();
+		System.out.println("sasir le deuxieme nombre   ");
+		
+		B = sc.nextInt();
+		System.out.println("sasir le troisieme nombre   ");
+
+		C = sc.nextInt();
+		if (A>B) {	
+		int temp = A ;
+		A = B ;
+		B = temp ;
+		}
+		if (A>C) {	
+			int temp = A ;
+			A = C ;
+			C = temp ;
+		}
+		if (B>C) {	
+			int temp = B ;
+			B = C ;
+			C = temp ;
+		}
+		System.out.println("l'ordre de ces trois nombre est :");
+		System.out.println(+A+">"+B+">"+C);
+
+		sc.close();
+		
+		
+		}}

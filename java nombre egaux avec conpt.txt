@@ -1,0 +1,45 @@
+package exo1;
+import java.util.Scanner;
+
+public class TestEtudiant {
+
+	public static void main(String[] args) {
+		int A;
+		int B;
+		int C;
+		Scanner sc = new Scanner(System.in);
+		System.out.println("sasir le premier nombre   ");
+		A = sc.nextInt();
+		System.out.println("sasir le deuxieme nombre   ");
+		B = sc.nextInt();
+		System.out.println("sasir le troisieme nombre   ");
+		C = sc.nextInt();
+		int compteur = 1;
+		
+		
+		if (A==B) {
+			compteur ++;
+		}
+		if (A==C) {
+			compteur ++;
+		}if (B==C) {
+			compteur ++;
+		}
+		
+		
+		if (A==B || A==C || B==C) {
+			System.out.println("il ya des nombre egaux");
+		}
+		else {
+			System.out.println("aucun des trois nobres soit egaux avec autre");
+			
+			
+		}
+		System.out.println("il ya "+compteur+" nombres egaux");
+		
+		sc.close();
+			
+		}
+		
+		
+		}

@@ -1,0 +1,19 @@
+package exo1;
+import java.util.Scanner;
+
+public class TestEtudiant {
+
+	public static void main(String[] args) {
+		int N;
+		int n=0;
+		Scanner sc = new Scanner(System.in);
+		System.out.println("saisir le nombre de repetition");
+		N = sc.nextInt();
+		while(n <= N) {
+			System.out.println("salam omar");
+			n++;
+		}
+		
+		sc.close();
+			
+		}}

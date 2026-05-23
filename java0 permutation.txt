@@ -1,0 +1,24 @@
+package exo1;
+import java.util.Scanner;
+
+public class TestEtudiant {
+
+	public static void main(String[] args) {
+		int A;
+		int B;
+		System.out.println("sasir deux nombre A et B ");
+		System.out.print("A : ");
+		Scanner sc = new Scanner(System.in);
+		A = sc.nextInt();
+		System.out.print("B : ");
+		B = sc.nextInt();
+		System.out.println("les nombres avant la permutation "+A+ " et " +B);
+		int temp = A ;
+		A = B ;
+		B = temp ;
+		System.out.println("nouveau A : "+A);
+		System.out.print("nouveau B : "+B);
+		sc.close();
+		
+		
+		}}

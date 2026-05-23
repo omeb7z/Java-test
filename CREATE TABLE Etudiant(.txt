@@ -1,0 +1,10 @@
+CREATE TABLE Etudiant(
+    CodeEtud INT PRIMARY KEY NOT NULL,
+    Nom varchar(20),
+    Prenom varchar(20),
+    DateNaiss DATE
+);
+CREATE TABLE Filieres(
+    Codefil INT PRIMARY KEY NOT NULL,
+    Nomfil varchar(20)
+);

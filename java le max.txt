@@ -1,0 +1,26 @@
+package exo1;
+import java.util.Scanner;
+
+public class TestEtudiant {
+
+	public static void main(String[] args) {
+		int A;
+		int B;
+		System.out.println("sasir deux nombre  ");
+		System.out.print("le premier nombre  : ");
+		Scanner sc = new Scanner(System.in);
+		A = sc.nextInt();
+		System.out.print("le deuxime nombre : ");
+		B = sc.nextInt();
+			if (A>B) {
+				System.out.println("le max est : "+A);
+			
+			}else {
+				System.out.println("le max est :"+B);
+			}
+		
+		
+		sc.close();
+		
+		
+		}}

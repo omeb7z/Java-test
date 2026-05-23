@@ -1,0 +1,22 @@
+package exo1;
+
+import java.util.Scanner;
+
+public class TestEtudiant {
+
+	public static void main(String[] args) {
+		int n,max;
+		Scanner sc = new Scanner(System.in);
+		System.out.println("veuiller entrer uu sairie de nombre");
+		n = sc.nextInt();
+		max = n;
+		do {
+			n = sc.nextInt();
+			if (max<n) {
+				max=n;}
+			}while(n!=0);
+		System.out.println("le max de se sairie de nombre est :"+max);
+	sc.close();
+	
+	}
+	}

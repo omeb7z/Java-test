@@ -1,0 +1,22 @@
+package exo1;
+
+import java.util.Scanner;
+
+public class TestEtudiant {
+
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		System.out.println("saisir un nombre et je te donne leur factoriell");
+		int n,F;
+		n = sc.nextInt();
+		F = 1;
+		for (int i=1;i<=n;i++) {
+			   F *= i;
+		}
+	System.out.println("le factoriell est :" +F);
+	
+	}
+	}
+	
+	
+	
